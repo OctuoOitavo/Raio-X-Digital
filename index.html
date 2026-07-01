@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raio-X Digital — Aprenda a identificar deepfakes e fake news</title>
+<meta name="description" content="Projeto educativo (TCC) para a comunidade escolar reconhecer mídias manipuladas por IA, fake news automatizadas e praticar segurança digital.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">Raio-X Digital <span class="brand-tag">TCC 2026</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Abrir menu">☰</button>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html" aria-current="page">Início</a></li>
+        <li><a href="deepfakes.html">Deepfakes</a></li>
+        <li><a href="fake-news.html">Fake News</a></li>
+        <li><a href="seguranca.html">Segurança</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="sobre.html">Sobre o TCC</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Educação midiática · Comunidade escolar</p>
+        <h1>Nem tudo o que você vê <em>foi realmente gravado</em>.</h1>
+        <p class="lede">Um site para alunos, professores e famílias aprenderem a reconhecer vídeos e imagens manipulados por inteligência artificial, entender como as fake news se espalham automaticamente e adotar hábitos simples de segurança na internet.</p>
+        <div class="cta-row">
+          <a href="deepfakes.html" class="btn btn-solid">Ver os sinais de um deepfake</a>
+          <a href="quiz.html" class="btn">Testar meu olho crítico</a>
+        </div>
+      </div>
+
+      <div class="scanner">
+        <div class="scanner-head">
+          <span><span class="dot">●</span> ANÁLISE FORENSE — DEMONSTRAÇÃO</span>
+          <span>passe o mouse ou toque nos pontos</span>
+        </div>
+        <div class="scanner-frame">
+          <svg viewBox="0 0 480 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustração de um rosto com pontos marcados indicando possíveis sinais de manipulação por IA">
+            <rect x="0" y="0" width="480" height="460" fill="#172233"></rect>
+
+            <!-- grid sutil -->
+            <g stroke="rgba(237,234,226,0.05)" stroke-width="1">
+              <line x1="0" y1="115" x2="480" y2="115"/>
+              <line x1="0" y1="230" x2="480" y2="230"/>
+              <line x1="0" y1="345" x2="480" y2="345"/>
+              <line x1="120" y1="0" x2="120" y2="460"/>
+              <line x1="240" y1="0" x2="240" y2="460"/>
+              <line x1="360" y1="0" x2="360" y2="460"/>
+            </g>
+
+            <!-- fundo com "erro" de borda -->
+            <ellipse cx="240" cy="250" rx="160" ry="185" fill="#1c2a3f"></ellipse>
+            <path d="M 100 190 Q 90 260 120 330" stroke="#e8a33d" stroke-width="1" stroke-dasharray="2 4" fill="none" opacity="0.5"></path>
+
+            <!-- silhueta cabelo -->
+            <path d="M 130 190 Q 130 80 240 75 Q 350 80 350 190 Q 350 150 320 140 Q 290 90 240 95 Q 190 90 160 140 Q 130 150 130 190 Z" fill="#0f1620"></path>
+
+            <!-- rosto -->
+            <ellipse cx="240" cy="250" rx="95" ry="120" fill="#e7e0cf"></ellipse>
+
+            <!-- orelhas + brinco assimétrico -->
+            <ellipse cx="148" cy="255" rx="14" ry="24" fill="#e7e0cf"></ellipse>
+            <ellipse cx="332" cy="255" rx="14" ry="24" fill="#e7e0cf"></ellipse>
+            <circle cx="148" cy="278" r="4" fill="#1b1f27"></circle>
+
+            <!-- olhos -->
+            <ellipse cx="205" cy="235" rx="16" ry="8" fill="#1b1f27"></ellipse>
+            <ellipse cx="278" cy="235" rx="16" ry="8" fill="#1b1f27"></ellipse>
+            <circle cx="208" cy="234" r="2.4" fill="#f5f1e8"></circle>
+            <circle cx="275" cy="236" r="1.2" fill="#f5f1e8"></circle>
+
+            <!-- sobrancelhas -->
+            <path d="M 188 218 Q 205 210 222 217" stroke="#1b1f27" stroke-width="3" fill="none" stroke-linecap="round"></path>
+            <path d="M 260 217 Q 278 209 296 217" stroke="#1b1f27" stroke-width="3" fill="none" stroke-linecap="round"></path>
+
+            <!-- nariz -->
+            <path d="M 240 235 L 232 275 Q 240 282 248 275" stroke="#c9bfa2" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+
+            <!-- boca com dentes irregulares -->
+            <path d="M 210 305 Q 240 320 270 305 Q 240 316 210 305 Z" fill="#8a3a34"></path>
+            <rect x="222" y="303" width="9" height="6" fill="#f5f1e8"></rect>
+            <rect x="232" y="304" width="7" height="5" fill="#f5f1e8"></rect>
+            <rect x="240" y="302" width="10" height="7" fill="#f5f1e8"></rect>
+            <rect x="251" y="304" width="6" height="5" fill="#f5f1e8"></rect>
+
+            <!-- pescoço / ombros -->
+            <path d="M 205 350 L 205 385 Q 240 400 275 385 L 275 350" fill="#e7e0cf"></path>
+            <path d="M 130 460 Q 150 380 240 375 Q 330 380 350 460 Z" fill="#1c2a3f" stroke="#0f1620" stroke-width="1"></path>
+
+            <!-- linha de varredura -->
+            <rect class="scan-line" x="0" width="480" height="2"></rect>
+
+            <!-- marcadores -->
+            <g class="marker" tabindex="0" data-label="Olhos" data-desc="Reflexos de luz desalinhados entre os dois olhos e piscadas com ritmo pouco natural são sinais clássicos de rosto gerado ou trocado por IA.">
+              <circle class="ring" cx="240" cy="235" r="46"></circle>
+            </g>
+            <g class="marker" tabindex="0" data-label="Orelha e brinco" data-desc="Assimetrias em joias, óculos ou piercings — um brinco que aparece de um lado e some do outro — indicam inconsistência entre os quadros do vídeo.">
+              <circle class="ring" cx="148" cy="266" r="30"></circle>
+            </g>
+            <g class="marker" tabindex="0" data-label="Contorno do cabelo" data-desc="Bordas 'derretidas' ou borradas onde o cabelo encontra a testa ou o fundo são um erro comum de composição em vídeos sintéticos.">
+              <circle class="ring" cx="240" cy="115" r="34"></circle>
+            </g>
+            <g class="marker" tabindex="0" data-label="Textura da pele" data-desc="Pele extremamente lisa, uniforme e sem poros, quase 'de cera', é típica de rostos totalmente gerados por IA.">
+              <circle class="ring" cx="240" cy="270" r="70"></circle>
+            </g>
+            <g class="marker" tabindex="0" data-label="Dentes" data-desc="Dentes com número, tamanho ou alinhamento estranhos — sem parecer uma arcada real — aparecem com frequência em rostos gerados.">
+              <circle class="ring" cx="240" cy="308" r="26"></circle>
+            </g>
+            <g class="marker" tabindex="0" data-label="Fundo da imagem" data-desc="Iluminação do rosto que não bate com a do ambiente, ou uma borda tremida entre a pessoa e o fundo, sugere uma sobreposição artificial.">
+              <circle class="ring" cx="105" cy="200" r="28"></circle>
+            </g>
+          </svg>
+        </div>
+        <p class="scanner-caption" id="scanner-caption" data-default="Explore os pontos marcados na imagem: cada um mostra um sinal comum de manipulação por IA usado em deepfakes reais.">Explore os pontos marcados na imagem: cada um mostra um sinal comum de manipulação por IA usado em deepfakes reais.</p>
+        <p class="scanner-hint">Ilustração meramente demonstrativa — não representa nenhuma pessoa real.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat">
+          <div class="num">3</div>
+          <div class="label">Frentes de estudo: deepfakes, fake news e segurança digital</div>
+        </div>
+        <div class="stat">
+          <div class="num">6</div>
+          <div class="label">Sinais de alerta explicados com exemplos práticos</div>
+        </div>
+        <div class="stat">
+          <div class="num">1</div>
+          <div class="label">Quiz interativo para testar o que você aprendeu</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Trilhas do site</p>
+        <h2>Três frentes para navegar com mais segurança</h2>
+        <p>Cada seção reúne explicações objetivas, exemplos e um checklist prático para levar para o dia a dia — dentro e fora da escola.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag mono">01 · Mídia sintética</span>
+          <h3>Deepfakes</h3>
+          <p>Como vídeos, áudios e imagens gerados por IA são criados e quais detalhes visuais entregam a manipulação.</p>
+          <a class="card-link" href="deepfakes.html">Ver os sinais →</a>
+        </div>
+        <div class="card">
+          <span class="tag mono">02 · Desinformação</span>
+          <h3>Fake News automatizadas</h3>
+          <p>Como bots e algoritmos aceleram a propagação de notícias falsas e como checar uma fonte antes de compartilhar.</p>
+          <a class="card-link" href="fake-news.html">Entender a engrenagem →</a>
+        </div>
+        <div class="card">
+          <span class="tag mono">03 · Prevenção</span>
+          <h3>Segurança na internet</h3>
+          <p>Hábitos simples de privacidade, senhas e verificação que reduzem o risco de cair em golpes on-line.</p>
+          <a class="card-link" href="seguranca.html">Ver o checklist →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Por que isso importa</p>
+        <h2>A manipulação de mídia deixou de ser rara</h2>
+        <p class="prose" style="max-width:70ch;">Ferramentas de inteligência artificial generativa tornaram muito mais fácil criar vídeos, áudios e imagens falsos e convincentes — e muito mais barato espalhá-los em escala. Isso afeta diretamente a comunidade escolar: golpes com voz clonada de familiares, fotos manipuladas usadas para constranger colegas, e notícias falsas que circulam mais rápido do que a verificação dos fatos.</p>
+      </div>
+      <div class="callout amber">
+        <h4>O objetivo deste site não é gerar medo da tecnologia</h4>
+        <p>É treinar um olhar mais atento: reconhecer os sinais, pausar antes de compartilhar e saber onde checar uma informação. Essa é a base da cidadania digital.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap center">
+      <h2>Pronto para testar o que você já percebe?</h2>
+      <p class="lede" style="margin:0 auto 28px;">Cinco casos rápidos, baseados em situações reais de golpes e desinformação, para colocar seu olhar crítico à prova.</p>
+      <a href="quiz.html" class="btn btn-solid">Começar o quiz</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h4>Raio-X Digital</h4>
+      <p class="small" style="max-width:32ch;">Projeto de Trabalho de Conclusão de Curso (TCC) sobre cidadania digital, com foco em deepfakes, fake news e segurança na internet.</p>
+    </div>
+    <div>
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="deepfakes.html">Deepfakes</a></li>
+        <li><a href="fake-news.html">Fake News</a></li>
+        <li><a href="seguranca.html">Segurança</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="sobre.html">Sobre o TCC</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Raio-X Digital — projeto educacional sem fins lucrativos.</span>
+    <span>#cidadaniadigital2026</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
